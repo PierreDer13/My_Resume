@@ -15,7 +15,7 @@
 - Utilisé en recherche : R, statistiques, bio-informatique (metabarcoding, phylogénie)
 - Bases : PHP, WordPress
 - Appliqué sur ce CV : données structurées JSON-LD, llms.txt (GEO)
-- En apprentissage : n8n, FastAPI, API LLM (OpenAI, Anthropic, Mistral), agents IA
+- En apprentissage : n8n, FastAPI, API LLM (OpenAI, Mistral…), agents IA
 - Langues : français, anglais C1 (équivalent TOEIC, examen interne Epitech)
 - Permis B et A
 
