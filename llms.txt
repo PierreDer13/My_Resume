@@ -1,0 +1,40 @@
+# Pierre Der Gazerian
+
+> Étudiant en 3e année à Epitech Marseille (Pré-MSc puis MSc, bac+5). Ancien biologiste (Master Biotechnologie, Aix-Marseille Université). Recherche une alternance de 33 mois en développement web et IA, disponible dès maintenant, basé à Marseille, véhiculé.
+
+- CV en ligne : https://pierreder13.github.io/My_Resume/
+- CV PDF : https://pierreder13.github.io/My_Resume/cv-pierre-der-gazerian.pdf
+- Portfolio : https://pierreder13.github.io/PortFolio/
+- GitHub : https://github.com/PierreDer13
+- LinkedIn : https://www.linkedin.com/in/pierre-der-gazerian-566a941b8/
+- Email : pierre.der-gazerian@epitech.eu
+
+## Compétences
+
+- Utilisé en projet : HTML, CSS, JavaScript, React, Vite, Python, Flask, SQL, PostgreSQL, Java 17, JavaFX, Git, Bash, PowerShell
+- Utilisé en recherche : R, statistiques, bio-informatique (metabarcoding, phylogénie)
+- Bases : PHP, WordPress
+- Appliqué sur ce CV : données structurées JSON-LD, llms.txt (GEO)
+- En apprentissage : n8n, FastAPI, API LLM (OpenAI, Anthropic, Mistral), agents IA
+- Langues : français, anglais C1 (équivalent TOEIC, examen interne Epitech)
+- Permis B et A
+
+## Projets
+
+- Oni Shin Tan : jeu de cartes stratégique en Java 17 / JavaFX, moteur à événements, IA adverse, tests unitaires. Site : https://pierreder13.github.io/PortFolio/oni-shin-tan/ · Code : https://github.com/PierreDer13/oni-shin-tan
+- CozyDesk : job board full-stack React, Vite, Flask, PostgreSQL. https://cozydesk-demo.vercel.app/
+- Portfolio numérique : HTML, CSS, JavaScript. https://pierreder13.github.io/PortFolio/
+- Ce CV : HTML, CSS, JavaScript, JSON-LD, llms.txt
+
+## Parcours
+
+- 2026 à 2029 : Pré-MSc puis MSc, Epitech Marseille
+- 2024 à 2026 : Technicien de laboratoire, Alphenyx (Marseille). Collecte, production et expédition d'échantillons biologiques dans le monde, gestion de stock, relation client.
+- 2023 : Stage de fin d'études, IMBE (Marseille). Projet Arbiozome, analyses statistiques sous R.
+- 2022 : Stage de Master 1, École Normale Supérieure (Paris). Metabarcoding et phylogénie ITS / 16S.
+- 2021 à 2023 : Master Biotechnologie, Biologie et Environnement, Aix-Marseille Université
+
+## Qualités et centres d'intérêt
+
+- Calme, réfléchi, autonome, esprit d'équipe, adaptable, curieux
+- Trail et running, lecture, potager, randonnée, rénovation

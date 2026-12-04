@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>CV Pierre Der Gazerian · Alternance dev web &amp; IA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=JetBrains+Mono:wght@400;600&family=Sarabun:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 0; }
+  :root { --ink:#12173a; --navy:#1d2a6e; --blue:#326bff; --lime:#b2f74d; --muted:#585d84; --line:#e3e5f2; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 210mm; }
+  body { font: 9.6pt/1.45 "Sarabun", system-ui, sans-serif; color: #23264a; -webkit-print-color-adjust: exact; print-color-adjust: exact; background: #fff; }
+  .page { width: 210mm; height: 297mm; display: grid; grid-template-columns: 66mm 1fr; overflow: hidden; }
+  a { color: inherit; text-decoration: none; }
+  .mono { font-family: "JetBrains Mono", monospace; }
+
+  aside { background: var(--ink); color: #c9cff2; padding: 12mm 7mm 10mm 8mm; display: flex; flex-direction: column; gap: 6.5mm; position: relative; }
+  aside::before { content: ""; position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px); background-size: 6mm 6mm; pointer-events: none; }
+  aside > * { position: relative; }
+  .photo { width: 40mm; height: 44mm; object-fit: cover; object-position: 50% 22%; border-radius: 4mm; border: 1.2mm solid #fff; display: block; }
+  .dispo { display: inline-flex; align-items: center; gap: 2mm; margin-top: 3mm; padding: 1mm 3mm; border-radius: 10mm; background: var(--lime); color: var(--ink); font: 700 8pt "Sarabun"; }
+  .dispo i { width: 2mm; height: 2mm; border-radius: 50%; background: #237a3b; }
+  aside h2 { font: 600 7.4pt "JetBrains Mono", monospace; letter-spacing: .1em; text-transform: uppercase; color: var(--lime); margin-bottom: 2.2mm; }
+  .contact li { list-style: none; margin-bottom: 1.6mm; font-size: 8.6pt; color: #fff; word-break: break-all; }
+  .contact li span { display: block; font: 6.8pt "JetBrains Mono", monospace; color: #8f96c9; text-transform: uppercase; letter-spacing: .06em; }
+  .skills li { list-style: none; display: flex; justify-content: space-between; gap: 2mm; padding: 1.1mm 0; border-bottom: 1px solid rgba(255,255,255,.08); font-size: 8.4pt; color: #fff; }
+  .skills li em { font: normal 6.8pt "JetBrains Mono", monospace; white-space: nowrap; align-self: center; padding: .3mm 1.6mm; border-radius: 4mm; }
+  .l3 { background: var(--lime); color: var(--ink); }
+  .l2 { background: var(--blue); color: #fff; }
+  .l1 { border: 1px dashed #8f96c9; color: #dfe3ff; }
+  .chips { display: flex; flex-wrap: wrap; gap: 1.4mm; }
+  .chips span { font-size: 7.8pt; padding: .6mm 2.4mm; border-radius: 4mm; background: rgba(255,255,255,.1); color: #fff; }
+  .small { font-size: 8.2pt; }
+
+  main { padding: 12mm 11mm 9mm 10mm; display: flex; flex-direction: column; }
+  .eyebrow { font: 600 7.6pt "JetBrains Mono", monospace; color: var(--blue); letter-spacing: .05em; }
+  h1 { font: 800 30pt/0.95 "Bricolage Grotesque", sans-serif; letter-spacing: -.03em; color: var(--ink); margin: 2mm 0 2.4mm; }
+  h1 span { color: var(--blue); }
+  .title { font: 700 11pt "Sarabun"; color: var(--ink); }
+  .title b { background: var(--lime); padding: 0 1.5mm; }
+  .pitch { margin-top: 3mm; padding: 3mm 4mm; border-left: 1.2mm solid var(--lime); background: #f4f5fb; color: #33375e; font-size: 9.2pt; }
+  section { margin-top: 5mm; }
+  main h2 { display: flex; align-items: center; gap: 2.5mm; font: 800 12.5pt "Bricolage Grotesque", sans-serif; color: var(--ink); margin-bottom: 2.4mm; }
+  main h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+  main h2 small { font: 600 7pt "JetBrains Mono", monospace; color: var(--blue); }
+  .item { display: grid; grid-template-columns: 22mm 1fr; gap: 3mm; margin-bottom: 2.6mm; }
+  .date { font: 600 7.6pt "JetBrains Mono", monospace; color: var(--blue); padding-top: .6mm; }
+  .item h3 { font: 700 9.8pt "Sarabun"; color: var(--ink); line-height: 1.3; }
+  .item h3 span { font-weight: 500; color: var(--muted); }
+  .item p { color: var(--muted); font-size: 8.9pt; }
+  .tags { display: flex; flex-wrap: wrap; gap: 1.2mm; margin-top: 1mm; }
+  .tags span { font: 6.9pt "JetBrains Mono", monospace; padding: .3mm 1.6mm; border-radius: 1mm; background: #e6edff; color: var(--navy); }
+  .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 2.6mm; }
+  .proj { border: 1px solid var(--line); border-radius: 2.4mm; padding: 2.4mm 3mm; }
+  .proj h3 { font: 700 9.6pt "Sarabun"; color: var(--ink); display: flex; justify-content: space-between; gap: 2mm; }
+  .proj h3 a { font: 600 6.8pt "JetBrains Mono", monospace; color: var(--blue); align-self: center; }
+  .proj p { font-size: 8.5pt; color: var(--muted); line-height: 1.35; margin-top: .6mm; }
+  footer { margin-top: auto; padding-top: 3mm; border-top: 1px solid var(--line); display: flex; justify-content: space-between; font: 7pt "JetBrains Mono", monospace; color: var(--muted); }
+  footer b { color: var(--blue); }
+</style>
+</head>
+<body>
+<div class="page">
+  <aside>
+    <div>
+      <img class="photo" src="assets/pierre.jpg" alt="Pierre Der Gazerian">
+      <span class="dispo"><i></i>Disponible dès maintenant</span>
+    </div>
+
+    <div>
+      <h2>Contact</h2>
+      <ul class="contact">
+        <li><span>email</span><a href="mailto:pierre.der-gazerian@epitech.eu">pierre.der-gazerian@epitech.eu</a></li>
+        <li><span>cv interactif</span><a href="https://pierreder13.github.io/My_Resume/">pierreder13.github.io/My_Resume</a></li>
+        <li><span>linkedin</span><a href="https://www.linkedin.com/in/pierre-der-gazerian-566a941b8/">in/pierre-der-gazerian</a></li>
+        <li><span>github</span><a href="https://github.com/PierreDer13">github.com/PierreDer13</a></li>
+        <li><span>téléphone</span>Sur demande</li>
+        <li><span>mobilité</span>Marseille · permis B + A, véhiculé</li>
+      </ul>
+    </div>
+
+    <div>
+      <h2>Stack</h2>
+      <ul class="skills">
+        <li>HTML · CSS · JS <em class="l3">projet</em></li>
+        <li>React · Vite <em class="l3">projet</em></li>
+        <li>Python · Flask <em class="l3">projet</em></li>
+        <li>SQL · PostgreSQL <em class="l3">projet</em></li>
+        <li>Java 17 · JavaFX <em class="l3">projet</em></li>
+        <li>R · statistiques <em class="l3">recherche</em></li>
+        <li>Git · Bash · PowerShell <em class="l3">quotidien</em></li>
+        <li>PHP · WordPress <em class="l2">bases</em></li>
+        <li>JSON-LD · llms.txt <em class="l2">appliqué</em></li>
+        <li>n8n · FastAPI · API LLM <em class="l1">à apprendre</em></li>
+      </ul>
+    </div>
+
+    <div>
+      <h2>Qualités</h2>
+      <div class="chips"><span>Calme</span><span>Réfléchi</span><span>Autonome</span><span>Esprit d'équipe</span><span>Adaptable</span><span>Curieux</span></div>
+    </div>
+
+    <div>
+      <h2>Langues</h2>
+      <p class="small">Français natif · Anglais C1 (équiv. TOEIC, examen interne Epitech)</p>
+    </div>
+
+    <div>
+      <h2>Hors écran</h2>
+      <p class="small">Trail &amp; running · lecture · potager · randonnée · rénovation</p>
+    </div>
+  </aside>
+
+  <main>
+    <p class="eyebrow">Candidature alternance · Marseille</p>
+    <h1>Pierre<br><span>Der Gazerian</span></h1>
+    <p class="title">Alternant développeur web &amp; IA · <b>33 mois</b> · Epitech Marseille</p>
+    <p class="pitch">Biologiste de formation, développeur par choix. Après un Master en biotechnologie, deux stages de recherche et deux ans en laboratoire, je me suis reconverti à Epitech. Je cherche une alternance pour apprendre à construire des sites WordPress, des agents IA (n8n, FastAPI, API LLM) et une visibilité qui tienne dans Google comme dans les IA.</p>
+
+    <section>
+      <h2>Formation</h2>
+      <div class="item"><span class="date">2026 → 2029</span><div>
+        <h3>Pré-MSc puis MSc (bac+5) <span>· Epitech Marseille</span></h3>
+        <p>Pédagogie par projets : développement, systèmes, algorithmique, données et IA, travail en équipe.</p></div></div>
+      <div class="item"><span class="date">2021 → 2023</span><div>
+        <h3>Master Biotechnologie, Biologie et Environnement <span>· Aix-Marseille Université</span></h3>
+        <p>Biologie végétale, biotechnologies, bio- et phytoremédiation, normes et risques agroalimentaires.</p></div></div>
+    </section>
+
+    <section>
+      <h2>Projets <small>code &amp; data</small></h2>
+      <div class="projects">
+        <div class="proj"><h3>CozyDesk <a href="https://cozydesk-demo.vercel.app/">démo ↗</a></h3><p>Job board full-stack : front React, API Flask, base PostgreSQL.</p><div class="tags"><span>React</span><span>Vite</span><span>Flask</span><span>PostgreSQL</span></div></div>
+        <div class="proj"><h3>Oni Shin Tan <a href="https://pierreder13.github.io/PortFolio/oni-shin-tan/">site ↗</a></h3><p>Jeu de cartes stratégique : moteur à événements, 122 cartes, IA adverse, tests unitaires.</p><div class="tags"><span>Java 17</span><span>JavaFX</span><span>Maven</span></div></div>
+        <div class="proj"><h3>Portfolio <a href="https://pierreder13.github.io/PortFolio/">site ↗</a></h3><p>Codé à la main sans framework, responsive, déployé sur GitHub Pages.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div></div>
+        <div class="proj"><h3>CV interactif + GEO <a href="https://pierreder13.github.io/My_Resume/">en ligne ↗</a></h3><p>Bureau interactif, JSON-LD et llms.txt pour être lisible par les IA.</p><div class="tags"><span>JS</span><span>JSON-LD</span><span>llms.txt</span></div></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Expériences</h2>
+      <div class="item"><span class="date">2024 → 2026</span><div>
+        <h3>Technicien de laboratoire <span>· Alphenyx, Marseille</span></h3>
+        <p>Collecte, production et expédition d'échantillons biologiques depuis Marseille vers le monde entier. Gestion de stock et relation client, délais serrés.</p></div></div>
+      <div class="item"><span class="date">2023</span><div>
+        <h3>Stage de fin d'études <span>· IMBE, Marseille</span></h3>
+        <p>Projet Arbiozome (encadrant : Steven Criquet). Impact d'intrants biofertilisants sur un sol de verger, analyses statistiques sous R.</p></div></div>
+      <div class="item"><span class="date">2022</span><div>
+        <h3>Stage de Master 1 <span>· École Normale Supérieure, Paris</span></h3>
+        <p>Département de biologie (encadrant : Richard Dorrell). Données de metabarcoding de microalgues, phylogénie ITS et 16S.</p></div></div>
+    </section>
+
+    <footer><span>Version interactive : <b>pierreder13.github.io/My_Resume</b></span><span>Tapez « alternance » sur le site 😉</span></footer>
+  </main>
+</div>
+</body>
+</html>

@@ -3,335 +3,711 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Pierre DER GAZERIAN | CV Digital</title>
+  <title>Pierre Der Gazerian | Alternance développeur web &amp; IA, Marseille</title>
+  <meta name="description" content="Pierre Der Gazerian, étudiant en 3e année à Epitech Marseille, ex-biologiste, cherche une alternance de 33 mois en développement web et IA (WordPress, PHP, Python, agents IA).">
+  <meta property="og:title" content="Pierre Der Gazerian | Alternance dev web & IA">
+  <meta property="og:description" content="Biologiste de formation, développeur par choix. Epitech Marseille, alternance 33 mois.">
+  <meta property="og:image" content="https://pierreder13.github.io/My_Resume/assets/pierre.jpg">
+  <meta property="og:type" content="profile">
+  <meta name="theme-color" content="#141a4a">
+  <link rel="alternate" type="text/plain" href="llms.txt" title="llms.txt">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet"
-    >
-
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Caveat:wght@600&family=JetBrains+Mono:wght@400;600&family=Sarabun:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Pierre Der Gazerian",
+    "jobTitle": "Étudiant développeur, recherche alternance web & IA",
+    "image": "https://pierreder13.github.io/My_Resume/assets/pierre.jpg",
+    "url": "https://pierreder13.github.io/My_Resume/",
+    "email": "mailto:pierre.der-gazerian@epitech.eu",
+    "address": { "@type": "PostalAddress", "addressLocality": "Marseille", "addressCountry": "FR" },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Aix-Marseille Université" }
+    ],
+    "affiliation": { "@type": "CollegeOrUniversity", "name": "Epitech Marseille" },
+    "knowsLanguage": ["fr", "en"],
+    "knowsAbout": ["PHP", "JavaScript", "React", "Python", "Flask", "SQL", "PostgreSQL", "Java", "R", "Data", "IA"],
+    "sameAs": [
+      "https://www.linkedin.com/in/pierre-der-gazerian-566a941b8/",
+      "https://github.com/PierreDer13",
+      "https://pierreder13.github.io/PortFolio/"
+    ]
+  }
+  </script>
 </head>
 
 <body>
-<div id="progress"></div>
+<a class="skip" href="#bureau">Aller au contenu</a>
+<div id="progress" aria-hidden="true"></div>
 
+<!-- ============ BARRE DE MENU ============ -->
+<nav class="menubar" aria-label="Navigation principale">
+  <a href="#top" class="menubar__prompt"><span class="dot"></span>pierre@bleuebuzz<span class="muted">:~$</span></a>
+  <ul>
+    <li><a href="#bureau">bureau</a></li>
+    <li><a href="#pourquoi">pourquoi</a></li>
+    <li><a href="#stack">stack</a></li>
+    <li><a href="#projets">projets</a></li>
+    <li><a href="#parcours">parcours</a></li>
+    <li><a href="#contact" class="menubar__cta">contact</a></li>
+  </ul>
+</nav>
 
-  <main>
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <div class="hero__grid">
+    <div class="hero__text">
+      <h1>Pierre<br><span>Der Gazerian</span></h1>
 
-    <header class="hero">
-
-      <div class="hero-text">
-        <p class="small-title">CV DIGITAL</p>
-
-        <h1>
-          Pierre<br>
-          <span>DER GAZERIAN</span>
-        </h1>
-
-        <p class="job-title">
-          ÉTUDIANT <strong>|</strong> EPITECH 3ÈME ANNÉE
-        </p>
+      <div class="term" aria-label="Terminal de présentation">
+        <div class="term__bar"><i></i><i></i><i></i><span>zsh · ~/candidature</span></div>
+        <pre class="term__body" id="heroTerm" aria-live="polite"><noscript>$ whoami
+pierre.der-gazerian
+$ cat objectif.txt
+alternance dev web &amp; IA · 33 mois · Marseille</noscript></pre>
       </div>
 
-      <div class="profile-area">
-        <img
-        src="Photo-CV.png"
-        alt="Portrait de Pierre DER GAZERIAN"
-        class="profile-image"
-        >
+      <p class="hero__pitch">
+        Biologiste de formation, développeur par choix. En 3<sup>e</sup> année à Epitech Marseille,
+        je cherche une <strong>alternance de 33 mois en développement web &amp; IA</strong>.
+        Sites WordPress, agents IA, visibilité dans les moteurs et les IA : c'est ce que je veux apprendre à construire, avec vous.
+      </p>
 
-        <div class="availability">
-          <span></span>
-          <a href="#contact" class="contact-form">Disponible pour une alternance</a>
+      <div class="hero__actions">
+        <a class="btn btn--lime" href="#bureau">Entrer dans le bureau <span aria-hidden="true">↓</span></a>
+        <a class="btn btn--ghost" href="cv-pierre-der-gazerian.pdf" download>CV PDF <span aria-hidden="true">⤓</span></a>
+      </div>
+      <p class="hint">Astuce : tapez <kbd>a</kbd><kbd>l</kbd><kbd>t</kbd><kbd>e</kbd><kbd>r</kbd><kbd>n</kbd><kbd>a</kbd><kbd>n</kbd><kbd>c</kbd><kbd>e</kbd> sur votre clavier.</p>
+    </div>
+
+    <!-- Badge d'accès -->
+    <div class="badge-wrap">
+      <div class="lanyard" aria-hidden="true"></div>
+      <figure class="badge" id="badge">
+        <div class="badge__clip" aria-hidden="true"></div>
+        <div class="badge__head">
+          <span class="badge__status" id="badgeStatus">VISITEUR</span>
+        </div>
+        <img src="assets/pierre.jpg" alt="Portrait de Pierre Der Gazerian" width="520" height="624">
+        <figcaption>
+          <strong>Pierre Der Gazerian</strong>
+          <span>Alternant dev web &amp; IA</span>
+          <span class="badge__meta">Epitech Marseille · 33 mois</span>
+          <span class="badge__dispo"><i></i>Disponible dès maintenant</span>
+        </figcaption>
+        <div class="badge__barcode" aria-hidden="true"></div>
+      </figure>
+    </div>
+  </div>
+
+  <!-- Touches de clavier qui défilent -->
+  <div class="keyrows" aria-hidden="true">
+    <div class="keyrow" data-dir="left"></div>
+    <div class="keyrow" data-dir="right"></div>
+    <div class="keyrow" data-dir="left"></div>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ LE BUREAU ============ -->
+<section class="desk-section" id="bureau" aria-labelledby="bureau-title">
+  <div class="section-head">
+    <p class="kicker">01 · le bureau</p>
+    <h2 id="bureau-title">Installez-vous, c'est mon bureau.</h2>
+    <p class="lead">Chaque objet ouvre une partie du CV. Survolez, cliquez. La lampe s'allume aussi.</p>
+  </div>
+
+  <div class="desk" id="desk">
+    <svg class="desk__svg" viewBox="0 0 1200 640" role="img" aria-labelledby="deskTitle deskDesc">
+      <title id="deskTitle">Bureau illustré de Pierre</title>
+      <desc id="deskDesc">Un bureau avec fenêtre sur Marseille, un écran, une fiole, un mug, une plante, un téléphone, un tableau en liège et une étagère. Chaque objet mène à une section du CV.</desc>
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" class="sky-top"/>
+          <stop offset="1" class="sky-bottom"/>
+        </linearGradient>
+        <linearGradient id="woodTop" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#c98d58"/>
+          <stop offset="1" stop-color="#a86c3c"/>
+        </linearGradient>
+        <radialGradient id="lampGlow" cx="0.5" cy="0" r="1">
+          <stop offset="0" stop-color="#fff3b0" stop-opacity=".85"/>
+          <stop offset="1" stop-color="#fff3b0" stop-opacity="0"/>
+        </radialGradient>
+        <pattern id="corkPat" width="8" height="8" patternUnits="userSpaceOnUse">
+          <rect width="8" height="8" fill="#c99a68"/>
+          <circle cx="2" cy="2" r="1" fill="#b4834f"/>
+          <circle cx="6" cy="5" r=".8" fill="#dcb486"/>
+        </pattern>
+      </defs>
+
+      <!-- Mur & sol -->
+      <rect class="wall" width="1200" height="640"/>
+      <rect class="floor" y="560" width="1200" height="80"/>
+      <rect class="baseboard" y="552" width="1200" height="10"/>
+
+      <!-- Fenêtre sur Marseille -->
+      <g class="window">
+        <rect x="60" y="50" width="290" height="230" rx="6" fill="url(#sky)"/>
+        <circle class="sun" cx="270" cy="120" r="26"/>
+        <g class="stars">
+          <circle cx="100" cy="80" r="2"/><circle cx="160" cy="105" r="1.5"/><circle cx="215" cy="72" r="2"/>
+          <circle cx="300" cy="90" r="1.5"/><circle cx="130" cy="140" r="1.2"/><circle cx="320" cy="150" r="1.8"/>
+        </g>
+        <!-- colline + Notre-Dame de la Garde -->
+        <path class="hill" d="M60 250 Q120 200 175 196 Q225 194 270 222 Q310 240 350 238 L350 280 L60 280Z"/>
+        <g class="ndg">
+          <rect x="150" y="168" width="50" height="30"/>
+          <rect x="168" y="138" width="14" height="32"/>
+          <path d="M165 140 L175 122 L185 140Z"/>
+          <rect x="173" y="110" width="4" height="13"/>
+          <circle cx="175" cy="108" r="3.5" class="ndg-gold"/>
+          <path d="M150 168 Q160 158 170 168Z M180 168 Q190 158 200 168Z"/>
+        </g>
+        <rect class="sea" x="60" y="252" width="290" height="28"/>
+        <path class="boat" d="M250 258 L290 258 L284 266 L256 266Z M268 240 L268 258 L285 256Z"/>
+        <g class="frame">
+          <rect x="60" y="50" width="290" height="230" rx="6" fill="none" stroke-width="12"/>
+          <line x1="205" y1="50" x2="205" y2="280" stroke-width="8"/>
+          <line x1="60" y1="165" x2="350" y2="165" stroke-width="8"/>
+        </g>
+        <rect class="sill" x="44" y="280" width="322" height="14" rx="3"/>
+      </g>
+
+      <!-- Horloge (heure réelle) -->
+      <g class="clock" transform="translate(500 82)">
+        <circle r="40" class="clock__face"/>
+        <circle r="40" fill="none" class="clock__rim" stroke-width="6"/>
+        <g class="clock__ticks"><rect x="-1.5" y="-34" width="3" height="7"/><rect x="-1.5" y="27" width="3" height="7"/><rect x="27" y="-1.5" width="7" height="3"/><rect x="-34" y="-1.5" width="7" height="3"/></g>
+        <line id="hHand" y2="-20" stroke-width="5" stroke-linecap="round" class="clock__hand"/>
+        <line id="mHand" y2="-30" stroke-width="3" stroke-linecap="round" class="clock__hand"/>
+        <circle r="4" class="clock__pin"/>
+      </g>
+
+      <!-- Étagère + livres → parcours -->
+      <a href="#parcours" class="hotspot" data-label="parcours" aria-label="Étagère : mon parcours">
+        <g>
+          <rect x="590" y="124" width="236" height="10" rx="2" class="shelf"/>
+          <rect x="604" y="46" width="26" height="78" rx="2" fill="#326bff"/>
+          <rect x="632" y="58" width="20" height="66" rx="2" fill="#b2f74d"/>
+          <rect x="654" y="40" width="30" height="84" rx="2" fill="#1d2a6e"/>
+          <rect x="686" y="64" width="18" height="60" rx="2" fill="#e85d75"/>
+          <g transform="rotate(14 728 124)"><rect x="712" y="52" width="22" height="72" rx="2" fill="#f2b84b"/></g>
+          <text x="617" y="112" class="spine" transform="rotate(-90 617 112)">EPITECH</text>
+          <text x="669" y="116" class="spine spine--light" transform="rotate(-90 669 116)">BIO · AMU</text>
+          <!-- trophée de trail -->
+          <rect x="772" y="104" width="38" height="20" rx="3" fill="#7d84b8"/>
+          <path d="M777 78 L805 78 L801 100 L781 100Z" fill="#f2b84b"/>
+          <circle cx="791" cy="88" r="5" fill="#fff6d6"/>
+        </g>
+      </a>
+
+      <!-- Tableau en liège → projets -->
+      <a href="#projets" class="hotspot" data-label="projets" aria-label="Tableau en liège : mes projets">
+        <g><g transform="translate(0 -160)">
+          <rect x="846" y="200" width="300" height="170" rx="6" fill="url(#corkPat)" stroke="#8a5a30" stroke-width="8"/>
+          <g transform="rotate(-5 900 255)"><rect x="868" y="222" width="70" height="62" fill="#fff"/><rect x="874" y="228" width="58" height="34" fill="#1d2a6e"/><text x="903" y="250" class="kanji">鬼</text></g>
+          <g transform="rotate(4 990 260)"><rect x="955" y="220" width="78" height="60" fill="#fff"/><rect x="961" y="226" width="66" height="30" fill="#326bff"/><rect x="961" y="262" width="40" height="5" fill="#ccd"/></g>
+          <g transform="rotate(-2 1090 260)"><rect x="1050" y="226" width="78" height="64" fill="#b2f74d"/><path d="M1058 276 L1074 258 L1088 268 L1104 246 L1120 252" stroke="#1d2a6e" stroke-width="3" fill="none"/></g>
+          <g transform="rotate(3 960 330)"><rect x="905" y="300" width="96" height="52" fill="#fff8c4"/><text x="914" y="331" class="hand">CozyDesk ✓</text></g>
+          <circle cx="903" cy="226" r="5" class="tack"/><circle cx="994" cy="222" r="5" class="tack tack--blue"/><circle cx="1089" cy="230" r="5" class="tack"/><circle cx="953" cy="304" r="5" class="tack tack--lime"/>
+        </g></g>
+      </a>
+
+      <!-- Lampe (interrupteur jour/nuit) -->
+      <g class="lamp" id="lamp" role="button" tabindex="0" aria-label="Allumer ou éteindre la lampe" aria-pressed="false">
+        <path class="lamp__beam" d="M130 238 L40 430 L300 430 L200 238Z" fill="url(#lampGlow)"/>
+        <ellipse cx="110" cy="424" rx="48" ry="9" fill="#1d2a6e"/>
+        <rect x="104" y="330" width="10" height="94" fill="#2b3687" rx="4"/>
+        <rect x="104" y="250" width="10" height="90" fill="#2b3687" rx="4" transform="rotate(28 109 335)"/>
+        <circle cx="109" cy="335" r="8" fill="#1d2a6e"/>
+        <path d="M128 214 L206 238 L190 262 L118 236Z" fill="#326bff"/>
+        <circle cx="152" cy="252" r="9" class="lamp__bulb"/>
+      </g>
+
+      <!-- Fiole d'Erlenmeyer → ex-biologiste / parcours -->
+      <a href="#parcours" class="hotspot" data-label="ex-labo" aria-label="Fiole de laboratoire : mon passé de biologiste">
+        <g>
+          <path d="M222 330 L222 360 L190 420 Q186 430 198 430 L270 430 Q282 430 278 420 L246 360 L246 330Z" fill="#e6f3ff" stroke="#1d2a6e" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M204 396 L264 396 L278 420 Q282 430 270 430 L198 430 Q186 430 190 420Z" fill="#b2f74d"/>
+          <circle class="bubble" cx="222" cy="414" r="4" fill="#fff"/>
+          <circle class="bubble b2" cx="244" cy="418" r="3" fill="#fff"/>
+          <circle class="bubble b3" cx="234" cy="410" r="2.5" fill="#fff"/>
+          <rect x="217" y="324" width="34" height="8" rx="2" fill="#1d2a6e"/>
+        </g>
+      </a>
+
+      <!-- Mug → pourquoi bleuebuzz -->
+      <a href="#pourquoi" class="hotspot" data-label="pourquoi vous" aria-label="Mug de café : pourquoi bleuebuzz">
+        <g>
+          <path class="steam" d="M318 360 q-10 -14 0 -28 q10 -14 0 -28" />
+          <path class="steam s2" d="M338 362 q-10 -14 0 -28 q10 -14 0 -28" />
+          <path d="M356 386 q26 0 26 18 q0 18 -26 18" fill="none" stroke="#fff" stroke-width="8"/>
+          <path d="M356 386 q26 0 26 18 q0 18 -26 18" fill="none" stroke="#1d2a6e" stroke-width="3"/>
+          <rect x="300" y="372" width="60" height="58" rx="8" fill="#fff" stroke="#1d2a6e" stroke-width="3"/>
+          <text x="330" y="407" class="mug-txt">&lt;/&gt;</text>
+        </g>
+      </a>
+
+      <!-- Écran → stack -->
+      <a href="#stack" class="hotspot" data-label="ma stack" aria-label="Écran : ma stack et vos langages">
+        <g>
+          <rect x="580" y="388" width="40" height="34" fill="#2b3687"/>
+          <ellipse cx="600" cy="424" rx="64" ry="8" fill="#1d2a6e"/>
+          <rect x="414" y="150" width="372" height="244" rx="14" fill="#12173a"/>
+          <rect x="428" y="164" width="344" height="206" rx="4" class="screen"/>
+          <circle cx="440" cy="176" r="3.5" fill="#ff5f57"/><circle cx="452" cy="176" r="3.5" fill="#febc2e"/><circle cx="464" cy="176" r="3.5" fill="#28c840"/>
+          <text x="760" y="179" class="screen-tab" text-anchor="end" id="screenFile">bleuebuzz.php</text>
+          <g id="screenCode" class="screen-code"></g>
+          <!-- post-its sur l'écran -->
+          <g transform="rotate(-6 790 190)"><rect x="770" y="164" width="44" height="40" fill="#b2f74d"/><text x="792" y="190" class="postit">PHP</text></g>
+          <g transform="rotate(5 410 200)"><rect x="386" y="178" width="44" height="40" fill="#fff8c4"/><text x="408" y="204" class="postit">IA</text></g>
+        </g>
+      </a>
+
+      <!-- Plateau du bureau -->
+      <path d="M50 430 L1150 430 L1172 470 L28 470Z" fill="url(#woodTop)"/>
+      <rect x="28" y="470" width="1144" height="20" fill="#8e5a30"/>
+      <rect x="70" y="490" width="22" height="72" fill="#6e4524"/>
+      <rect x="1108" y="490" width="22" height="72" fill="#6e4524"/>
+      <rect x="860" y="490" width="230" height="56" rx="4" fill="#9b6537"/>
+      <rect x="950" y="512" width="50" height="8" rx="4" fill="#e9c08f"/>
+
+      <!-- Clavier réactif -->
+      <g id="deskKbd" class="desk-kbd" transform="translate(452 440)"></g>
+      <!-- Souris -->
+      <rect x="800" y="442" width="26" height="20" rx="10" fill="#fff" stroke="#1d2a6e" stroke-width="2.5"/>
+
+      <!-- Plante (potager) → hobbies -->
+      <a href="#hobbies" class="hotspot" data-label="hobbies" aria-label="Plant de tomates : mes hobbies">
+        <g>
+          <g class="leaves">
+            <path d="M955 362 Q940 300 960 250" stroke="#2f7d3a" stroke-width="5" fill="none"/>
+            <path d="M962 300 Q990 280 1000 250" stroke="#2f7d3a" stroke-width="4" fill="none"/>
+            <path d="M950 320 Q920 300 912 270" stroke="#2f7d3a" stroke-width="4" fill="none"/>
+            <ellipse cx="962" cy="250" rx="16" ry="9" fill="#4caf50" transform="rotate(-30 962 250)"/>
+            <ellipse cx="1000" cy="250" rx="15" ry="8" fill="#43a047" transform="rotate(40 1000 250)"/>
+            <ellipse cx="912" cy="270" rx="15" ry="8" fill="#66bb6a" transform="rotate(-50 912 270)"/>
+            <ellipse cx="985" cy="285" rx="13" ry="7" fill="#4caf50" transform="rotate(20 985 285)"/>
+            <ellipse cx="930" cy="305" rx="13" ry="7" fill="#43a047" transform="rotate(-20 930 305)"/>
+            <circle cx="993" cy="270" r="10" fill="#e53935"/><circle cx="920" cy="290" r="9" fill="#ef5350"/><circle cx="968" cy="318" r="8" fill="#f4511e"/>
+          </g>
+          <path d="M922 362 L998 362 L988 430 L932 430Z" fill="#d9774a"/>
+          <rect x="916" y="354" width="88" height="14" rx="3" fill="#c0643a"/>
+        </g>
+      </a>
+
+      <!-- Téléphone → contact -->
+      <a href="#contact" class="hotspot" data-label="contact" aria-label="Téléphone : me contacter">
+        <g class="phone">
+          <path d="M1040 430 L1090 430 L1080 404 L1050 404Z" fill="#2b3687"/>
+          <g class="phone__body">
+            <rect x="1036" y="318" width="58" height="104" rx="9" fill="#12173a"/>
+            <rect x="1041" y="326" width="48" height="86" rx="4" fill="#326bff"/>
+            <text x="1065" y="352" class="phone-txt">appel</text>
+            <text x="1065" y="366" class="phone-txt phone-txt--b">bleuebuzz</text>
+            <circle cx="1053" cy="396" r="6" fill="#e53935"/><circle cx="1077" cy="396" r="6" fill="#28c840"/>
+          </g>
+        </g>
+      </a>
+
+      <!-- Chaussures de trail -->
+      <a href="#hobbies" class="hotspot" data-label="trail" aria-label="Chaussures de trail : mes hobbies">
+        <g>
+          <path d="M260 600 Q262 580 280 578 L300 576 Q318 586 344 590 Q362 594 360 604 L262 606Z" fill="#326bff"/>
+          <path d="M262 604 L360 604 L360 610 L262 610Z" fill="#b2f74d"/>
+          <path d="M374 604 Q376 584 394 582 L414 580 Q432 590 458 594 Q476 598 474 608 L376 610Z" fill="#326bff"/>
+          <path d="M376 608 L474 608 L474 614 L376 614Z" fill="#b2f74d"/>
+        </g>
+      </a>
+    </svg>
+
+    <!-- étiquettes HTML posées sur les objets -->
+    <div class="desk__labels" aria-hidden="true">
+      <span style="left:59%;top:4%">Parcours</span>
+      <span style="left:83%;top:35%">Projets</span>
+      <span style="left:19.5%;top:73%">Ex-labo</span>
+      <span style="left:28%;top:51%">Pourquoi vous</span>
+      <span style="left:50%;top:63%">Ma stack</span>
+      <span style="left:80%;top:72%">Hobbies</span>
+      <span style="left:89%;top:46%">Contact</span>
+      <span style="left:10%;top:28%" class="lbl-lamp">Lampe ✦</span>
+    </div>
+  </div>
+
+  <ul class="desk__list">
+    <li><a href="#pourquoi">☕ Pourquoi vous</a></li>
+    <li><a href="#stack">🖥️ Ma stack</a></li>
+    <li><a href="#projets">📌 Projets</a></li>
+    <li><a href="#parcours">🧪 Parcours</a></li>
+    <li><a href="#hobbies">🍅 Hobbies</a></li>
+    <li><a href="#contact">📱 Contact</a></li>
+  </ul>
+</section>
+
+<!-- ============ POURQUOI BLEUEBUZZ ============ -->
+<section class="why" id="pourquoi" aria-labelledby="why-title">
+  <div class="section-head">
+    <p class="kicker">02 · le mug · pourquoi vous</p>
+    <h2 id="why-title">« Les diplômes ne font pas tout. »<br><span>Bonne nouvelle : j'en ai changé.</span></h2>
+  </div>
+
+  <div class="why__grid">
+    <article class="why__card reveal">
+      <span class="why__num">01</span>
+      <h3>J'apprends vite, et je l'ai prouvé</h3>
+      <p>Master en biotechnologie, deux stages de recherche, puis deux ans en laboratoire. J'ai choisi de repartir de zéro en informatique à Epitech : pédagogie par projets, autonomie, beaucoup de code. L'envie d'apprendre que vous cherchez, c'est le fil de mon parcours.</p>
+    </article>
+    <article class="why__card reveal">
+      <span class="why__num">02</span>
+      <h3>Votre virage IA, c'est mon cap</h3>
+      <p>Sites WordPress, GEO, agents IA connectés aux outils métier avec n8n et FastAPI : vous faites concrètement ce que je veux apprendre. Je viens de la donnée (statistiques sous R, bio-informatique) et j'ai déjà monté une API Python avec Flask.</p>
+    </article>
+    <article class="why__card reveal">
+      <span class="why__num">03</span>
+      <h3>Je sais parler aux clients</h3>
+      <p>Chez Alphenyx, je gérais la collecte, la production et l'expédition d'échantillons dans le monde entier, avec le stock et la relation client. Une TPE qui attend son site a besoin de quelqu'un de rigoureux et joignable : c'est mon quotidien depuis deux ans.</p>
+    </article>
+  </div>
+
+  <ol class="method reveal" aria-label="Comment je travaille">
+    <li><b>Comprendre</b> le besoin du client</li>
+    <li><b>Prototyper</b> vite, montrer tôt</li>
+    <li><b>Livrer</b> propre, testé, documenté</li>
+    <li><b>Mesurer</b> puis ajuster</li>
+  </ol>
+</section>
+
+<!-- ============ STACK ============ -->
+<section class="stack" id="stack" aria-labelledby="stack-title">
+  <div class="section-head section-head--light">
+    <p class="kicker">03 · l'écran · vos langages</p>
+    <h2 id="stack-title">Je parle déjà un peu votre langue.</h2>
+    <p class="lead">Votre stack, mon niveau réel. Pas de pourcentages inventés : ce que j'ai déjà fait, et ce que je veux apprendre chez vous.</p>
+  </div>
+
+  <div class="stack__grid">
+    <div class="editor reveal">
+      <div class="editor__tabs" role="tablist" aria-label="Fichiers de code">
+        <button role="tab" aria-selected="true" data-tab="php">pierre.php</button>
+        <button role="tab" aria-selected="false" data-tab="py">agent.py</button>
+        <button role="tab" aria-selected="false" data-tab="json">schema.json</button>
+        <button role="tab" aria-selected="false" data-tab="js">app.jsx</button>
+      </div>
+<pre class="editor__code" data-panel="php"><code><span class="c">&lt;?php</span>
+<span class="c">/**
+ * Plugin Name: Pierre, alternant
+ * Description: Un dev de plus dans l'équipe.
+ */</span>
+<span class="k">add_action</span>(<span class="s">'init'</span>, <span class="k">function</span> () {
+    <span class="v">$pierre</span> = [
+        <span class="s">'ecole'</span>   =&gt; <span class="s">'Epitech Marseille'</span>,
+        <span class="s">'rythme'</span>  =&gt; <span class="s">'alternance, 33 mois'</span>,
+        <span class="s">'dispo'</span>   =&gt; <span class="s">'maintenant'</span>,
+        <span class="s">'permis'</span>  =&gt; [<span class="s">'B'</span>, <span class="s">'A'</span>],
+    ];
+    <span class="k">do_action</span>(<span class="s">'bleuebuzz_recrute'</span>, <span class="v">$pierre</span>);
+});</code></pre>
+<pre class="editor__code" data-panel="py" hidden><code><span class="k">from</span> fastapi <span class="k">import</span> FastAPI
+
+app = FastAPI(title=<span class="s">"pierre-api"</span>)
+
+<span class="d">@app.get</span>(<span class="s">"/profil"</span>)
+<span class="k">def</span> <span class="f">profil</span>():
+    <span class="k">return</span> {
+        <span class="s">"avant"</span>: <span class="s">"biologie, stats sous R"</span>,
+        <span class="s">"maintenant"</span>: <span class="s">"Epitech, 3e année"</span>,
+        <span class="s">"deja_fait"</span>: [<span class="s">"Flask"</span>, <span class="s">"PostgreSQL"</span>, <span class="s">"React"</span>],
+        <span class="s">"a_apprendre"</span>: [<span class="s">"n8n"</span>, <span class="s">"agents IA"</span>, <span class="s">"GEO"</span>],
+    }</code></pre>
+<pre class="editor__code" data-panel="json" hidden><code><span class="c">// ce CV embarque ce JSON-LD dans son &lt;head&gt;</span>
+{
+  <span class="s">"@context"</span>: <span class="s">"https://schema.org"</span>,
+  <span class="s">"@type"</span>: <span class="s">"Person"</span>,
+  <span class="s">"name"</span>: <span class="s">"Pierre Der Gazerian"</span>,
+  <span class="s">"jobTitle"</span>: <span class="s">"Alternant dev web &amp; IA"</span>,
+  <span class="s">"affiliation"</span>: <span class="s">"Epitech Marseille"</span>,
+  <span class="s">"knowsAbout"</span>: [<span class="s">"PHP"</span>, <span class="s">"Python"</span>, <span class="s">"SQL"</span>, <span class="s">"IA"</span>]
+}
+<span class="c">// + un llms.txt à la racine, lisible par les IA</span></code></pre>
+<pre class="editor__code" data-panel="js" hidden><code><span class="k">export default function</span> <span class="f">Equipe</span>() {
+  <span class="k">const</span> [membres, setMembres] = <span class="f">useState</span>(<span class="n">13</span>);
+
+  <span class="k">return</span> (
+    &lt;<span class="t">button</span> <span class="v">onClick</span>={() =&gt; <span class="f">setMembres</span>(membres + <span class="n">1</span>)}&gt;
+      Recruter Pierre ({membres} → {membres + <span class="n">1</span>})
+    &lt;/<span class="t">button</span>&gt;
+  );
+}</code></pre>
+      <div class="editor__status"><span>UTF-8</span><span id="editorLang">PHP</span><span>Ln 1, Col 1</span></div>
+    </div>
+
+    <ul class="match reveal" aria-label="Correspondance de stack">
+      <li><span class="match__tech">HTML · CSS · JavaScript</span><span class="lvl lvl--3">utilisé en projet</span><small>Portfolio, CozyDesk, ce CV</small></li>
+      <li><span class="match__tech">React · Vite</span><span class="lvl lvl--3">utilisé en projet</span><small>Front du job board CozyDesk</small></li>
+      <li><span class="match__tech">Python · Flask → FastAPI</span><span class="lvl lvl--3">utilisé en projet</span><small>API Flask de CozyDesk, même logique que FastAPI</small></li>
+      <li><span class="match__tech">SQL · PostgreSQL</span><span class="lvl lvl--3">utilisé en projet</span><small>Modèle de données de CozyDesk</small></li>
+      <li><span class="match__tech">Java 17 · JavaFX</span><span class="lvl lvl--3">utilisé en projet</span><small>Oni Shin Tan, jeu complet avec IA adverse</small></li>
+      <li><span class="match__tech">R · statistiques</span><span class="lvl lvl--3">utilisé en recherche</span><small>Stages IMBE et ENS</small></li>
+      <li><span class="match__tech">PHP · WordPress</span><span class="lvl lvl--2">bases</span><small>Je veux maîtriser vos plugins maison</small></li>
+      <li><span class="match__tech">JSON-LD · llms.txt (GEO)</span><span class="lvl lvl--2">appliqué ici</span><small>Ce CV est lisible par les IA</small></li>
+      <li><span class="match__tech">n8n · API LLM (OpenAI, Anthropic, Mistral)</span><span class="lvl lvl--1">à apprendre</span><small>Ma priorité numéro un</small></li>
+      <li><span class="match__tech">Bash · PowerShell · Git</span><span class="lvl lvl--3">au quotidien</span><small>Workflow Epitech</small></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ PINBOARD PROJETS ============ -->
+<section class="board-section" id="projets" aria-labelledby="projets-title">
+  <div class="section-head section-head--light">
+    <p class="kicker">04 · le liège · projets</p>
+    <h2 id="projets-title">Ce que j'ai construit.</h2>
+    <p class="lead">Survolez une carte pour voir l'aperçu. Les sites en ligne se chargent en direct.</p>
+  </div>
+
+  <div class="board">
+    <article class="pin" style="--r:-3deg" data-live="https://pierreder13.github.io/PortFolio/oni-shin-tan/">
+      <i class="pin__tack" aria-hidden="true"></i>
+      <div class="pin__shot">
+        <div class="cover cover--oni" aria-hidden="true"><b>鬼神譚</b><span>Oni Shin Tan</span></div>
+        <div class="preview preview--live" aria-hidden="true"><div class="browser"><i></i><i></i><i></i><span>pierreder13.github.io/PortFolio/oni-shin-tan</span></div><div class="frame-slot"></div></div>
+      </div>
+      <div class="pin__body">
+        <h3>Oni Shin Tan</h3>
+        <p>Jeu de cartes stratégique dans le Japon d'Edo. Moteur à événements, effets de cartes, IA adverse, mode aventure et tests unitaires.</p>
+        <p class="tags"><span>Java 17</span><span>JavaFX</span><span>Maven</span><span>JUnit</span></p>
+        <a href="https://pierreder13.github.io/PortFolio/oni-shin-tan/" target="_blank" rel="noopener">Site du jeu ↗</a>
+        <a href="https://github.com/PierreDer13/oni-shin-tan" target="_blank" rel="noopener">Code source ↗</a>
+        <button class="pin__toggle" type="button">Aperçu</button>
+      </div>
+      <span class="pin__note">en cours</span>
+    </article>
+
+    <article class="pin" style="--r:2deg" data-live="https://cozydesk-demo.vercel.app/">
+      <i class="pin__tack pin__tack--blue" aria-hidden="true"></i>
+      <div class="pin__shot">
+        <div class="cover cover--cozy" aria-hidden="true"><b>CozyDesk</b><span>job board</span></div>
+        <div class="preview preview--live" aria-hidden="true"><div class="browser"><i></i><i></i><i></i><span>cozydesk-demo.vercel.app</span></div><div class="frame-slot"></div></div>
+      </div>
+      <div class="pin__body">
+        <h3>CozyDesk</h3>
+        <p>Job board full-stack : front React, API Flask, base PostgreSQL.</p>
+        <p class="tags"><span>React</span><span>Vite</span><span>Flask</span><span>PostgreSQL</span></p>
+        <a href="https://cozydesk-demo.vercel.app/" target="_blank" rel="noopener">Démo en ligne ↗</a>
+        <button class="pin__toggle" type="button">Aperçu</button>
+      </div>
+    </article>
+
+    <article class="pin" style="--r:-1.5deg" data-live="https://pierreder13.github.io/PortFolio/">
+      <i class="pin__tack pin__tack--lime" aria-hidden="true"></i>
+      <div class="pin__shot">
+        <div class="cover cover--folio" aria-hidden="true"><b>Portfolio</b><span>pierreder13.github.io</span></div>
+        <div class="preview preview--live" aria-hidden="true"><div class="browser"><i></i><i></i><i></i><span>pierreder13.github.io/PortFolio</span></div><div class="frame-slot"></div></div>
+      </div>
+      <div class="pin__body">
+        <h3>Portfolio numérique</h3>
+        <p>Mon portfolio, codé à la main sans framework. Responsive, animé, déployé sur GitHub Pages.</p>
+        <p class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></p>
+        <a href="https://pierreder13.github.io/PortFolio/" target="_blank" rel="noopener">Voir le site ↗</a>
+        <button class="pin__toggle" type="button">Aperçu</button>
+      </div>
+    </article>
+
+    <article class="pin" style="--r:2.5deg">
+      <i class="pin__tack" aria-hidden="true"></i>
+      <div class="pin__shot">
+        <div class="cover cover--geo" aria-hidden="true"><b>llms.txt</b><span>CV lisible par les IA</span></div>
+        <div class="preview preview--code" aria-hidden="true"><pre># Pierre Der Gazerian
+&gt; Étudiant Epitech Marseille,
+&gt; alternance dev web &amp; IA.
+
+## Compétences
+- PHP, JS, Python, SQL
+- Java, R, React, Flask
+
+## Contact
+- pierre.der-gazerian@…</pre></div>
+      </div>
+      <div class="pin__body">
+        <h3>Ce CV, version GEO</h3>
+        <p>Données structurées JSON-LD et fichier llms.txt : ChatGPT, Claude ou Perplexity peuvent me lire et me citer. Un clin d'œil à VizibiliA.</p>
+        <p class="tags"><span>HTML</span><span>CSS</span><span>JS</span><span>JSON-LD</span></p>
+        <a href="llms.txt" target="_blank">Lire le llms.txt ↗</a>
+      </div>
+    </article>
+
+    <article class="pin" style="--r:-2deg">
+      <i class="pin__tack pin__tack--blue" aria-hidden="true"></i>
+      <div class="pin__shot">
+        <div class="cover cover--data" aria-hidden="true"><b>R</b><span>stats · sol de verger</span></div>
+        <div class="preview preview--chart" aria-hidden="true">
+          <svg viewBox="0 0 220 120"><line x1="20" y1="100" x2="210" y2="100" stroke="#1d2a6e"/><line x1="20" y1="10" x2="20" y2="100" stroke="#1d2a6e"/>
+            <g fill="#326bff"><rect x="34" y="52" width="26" height="30"/><rect x="84" y="38" width="26" height="34"/><rect x="134" y="26" width="26" height="32"/><rect x="184" y="44" width="20" height="30"/></g>
+            <g stroke="#1d2a6e" stroke-width="2"><line x1="47" y1="40" x2="47" y2="92"/><line x1="97" y1="24" x2="97" y2="86"/><line x1="147" y1="14" x2="147" y2="70"/><line x1="194" y1="32" x2="194" y2="88"/></g>
+            <g stroke="#b2f74d" stroke-width="3"><line x1="34" y1="66" x2="60" y2="66"/><line x1="84" y1="54" x2="110" y2="54"/><line x1="134" y1="40" x2="160" y2="40"/><line x1="184" y1="60" x2="204" y2="60"/></g>
+            <text x="150" y="10" font-size="9" fill="#1d2a6e">p &lt; 0.05 *</text></svg>
         </div>
       </div>
-
-    </header>
-
-    <div class="introduction">
-      <p>
-        Actuellement en 3ème année à Epitech, je suis à la recherche
-        d’une alternance en data et IA pour une durée de 33 mois,
-        disponible dès maintenant.
-      </p>
-    </div>
-
-    <div class="cv-layout">
-
-      <aside class="sidebar">
-
-        <section class="cv-section contact-section">
-          <h2>Contact</h2>
-
-          <ul class="contact-list">
-            <li>📍 Marseille, mobile en France</li>
-            <li>📞 Sur demande</li>
-            <li>✉️ <a href="mailto:pierre.der-gazerian@epitech.eu">E-mail</a></li>
-            <li>🚗 Permis B + A, véhiculé</li>
-            <li>🔗 <a href="https://www.linkedin.com/in/pierre-der-gazerian-566a941b8/" target="_blank">LinkedIn</a></li>
-            <li>💼 <a href="https://pierreder13.github.io/PortFolio/">Portfolio</a></li>
-          </ul>
-        </section>
-
-        <section class="cv-section competences-section">
-          <h2>Compétences</h2>
-
-          <div class="skill-list">
-            <div class="skill">
-              <div class="skill-header">
-                <span>Python / node.js</span>
-                <span>30%</span>
-              </div>
-              <div class="skill-bar">
-                <span style="--skill-width: 30%"></span>
-              </div>
-            </div>
-
-            <div class="skill">
-              <div class="skill-header">
-                <span>Javascript / php</span>
-                <span>25%</span>
-              </div>
-              <div class="skill-bar">
-                <span style="--skill-width: 25%"></span>
-              </div>
-            </div>
-
-            <div class="skill">
-              <div class="skill-header">
-                <span>HTML / CSS / React</span>
-                <span>40%</span>
-              </div>
-              <div class="skill-bar">
-                <span style="--skill-width: 40%"></span>
-              </div>
-            </div>
-
-            <div class="skill">
-              <div class="skill-header">
-                <span>Bash / PowerShell / R-studio</span>
-                <span>25%</span>
-              </div>
-              <div class="skill-bar">
-                <span style="--skill-width: 25%"></span>
-              </div>
-            </div>
-
-            <div class="skill">
-              <div class="skill-header">
-                <span>SQL</span>
-                <span>25%</span>
-              </div>
-              <div class="skill-bar">
-                <span style="--skill-width: 25%"></span>
-              </div>
-            </div>
-
-            <div class="skill">
-              <div class="skill-header">
-                <span>Java / C#</span>
-                <span>20%</span>
-              </div>
-              <div class="skill-bar">
-                <span style="--skill-width: 20%"></span>
-              </div>
-            </div>
-
-            <div class="skill">
-              <div class="skill-header">
-                <span>Anglais (B2)</span>
-                <span>85%</span>
-              </div>
-              <div class="skill-bar">
-                <span style="--skill-width: 85%"></span>
-              </div>
-            </div>
-          </div>
-        </section>
-          
-        <section class="cv-section2 soft-section">
-          <h2>Soft skills</h2>
-
-          <div class="tags">
-            <span>Calme</span>
-            <span>Réfléchi</span>
-            <span>Autonomie</span>
-            <span>Travail en équipe</span>
-            <span>Adaptabilité</span>
-          </div>
-        </section>
-
-        <section class="cv-section2">
-          <h2>Hobbies</h2>
-
-          <ul class="hobbies-list hobbies-section">
-            <li><a href="https://www.strava.com/athletes/145033553">Running / Trail</a></li>
-            <li> <a href="https://www.gleeph.com/profile/AC6ACF04C1B241F2B1912137DB333014">Lecture</a></li>
-            <li>Potager</li>
-            <li>Randonnée</li>
-            <li>Rénovation</li>
-          </ul>
-        </section>
-
-      </aside>
-
-      <div class="main-content">
-
-        <section class="cv-section formation-section">
-          <h2>Formations</h2>
-
-          <article class="timeline-item">
-            <div class="timeline-date">2026 — 2029</div>
-            <div class="timeline-content">
-              <h3>Pré-Master of Science | Epitech Marseille</h3>
-              <p>
-                Formation intensive menant au MSc (bac+5) : développement, systèmes, algorithmique, gestion de données et de l’IA, avec des projets concrets en équipe.
-              </p>
-            </div>
-          </article>
-
-          <article class="timeline-item">
-            <div class="timeline-date">2021 — 2023</div>
-            <div class="timeline-content">
-              <h3>
-                Master Biotechnologie, Biologie et Environnement |
-                Aix-Marseille Université
-              </h3>
-              <p>Approfondissement de mes connaissances en biologie végétale,
-                 biotechnologie, bio- et phyto-remédiation, ainsi qu’en normes 
-                 et risques agroalimentaires.</p>
-            </div>
-          </article>
-        </section>
-
-        <section class="cv-section projets-section">
-          <h2>Projets</h2>
-
-          <article class="timeline-item">
-            <div class="timeline-date">2026</div>
-            <div class="timeline-content">
-              <h3><a href="https://pierreder13.github.io/PortFolio/" target="_blank">Portfolio numérique</a> | Epitech</h3>
-              <p>HTML / CSS / javascript</p>
-            </div>
-          </article>
-
-          <article class="timeline-item">
-            <div class="timeline-date">2026</div>
-            <div class="timeline-content">
-              <h3><a href="https://cozydesk-demo.vercel.app/" target="_blank">Job board CozyDesk</a> | Epitech</h3>
-              <p>React / vite / Flask / PostgreSQL</p>
-            </div>
-          </article>
-
-          <article class="timeline-item">
-            <div class="timeline-date">En cours</div>
-            <div class="timeline-content">
-              <h3>Jeu vidéo en Java | Epitech</h3>
-              <p>Java</p>
-            </div>
-          </article>
-        </section>
-
-        <section class="cv-section experience-section">
-          <h2>Expériences professionnelles</h2>
-
-          <article class="timeline-item">
-            <div class="timeline-date">2024 — 2026</div>
-            <div class="timeline-content">
-              <h3>Technicien de Laboratoire | Alphenyx</h3>
-              <p>
-                Gestion de collecte, production et livraison d’échantillons
-                biologiques depuis Marseille et dans le monde. Gestion de
-                stock et relation client.
-              </p>
-            </div>
-          </article>
-
-          <article class="timeline-item">
-            <div class="timeline-date">2023</div>
-            <div class="timeline-content">
-              <h3>
-                Stage de fin d’étude |
-                Institut Méditerranéen de Biodiversité et d’Écologie marine et continentale (IMBE)
-              </h3>
-              <p>
-                Stage en laboratoire supervisé par Steven Criquet, chercheur de l’IMBE, dans le cadre du projet Arbiozome.<br>
-                Caractérisation et quantification de l’impact d’intrants biofertilisants sur un sol de verger, avec analyses statistiques sous R.
-
-              </p>
-            </div>
-          </article>
-
-          <article class="timeline-item">
-            <div class="timeline-date">2022</div>
-            <div class="timeline-content">
-              <h3>
-                Stage Master 1 |
-                École Normale Supérieure de Paris
-              </h3>
-              <p>
-              Stage en laboratoire supervisé par Richard Dorrel au département de biologie.<br>
-              Élaboration de données metabarcoding issues d’échantillons de microalgues et 
-              analyses phylogénétiques des séquences ITS/ 16s.
-
-              </p>
-            </div>
-          </article>
-        </section>
-      
+      <div class="pin__body">
+        <h3>Impact des biofertilisants</h3>
+        <p>Stage IMBE, projet Arbiozome : protocole terrain, mesures en labo, traitement et analyses statistiques sous R.</p>
+        <p class="tags"><span>R</span><span>Statistiques</span><span>Data</span></p>
       </div>
+      <span class="pin__note">data</span>
+    </article>
+
+    <article class="pin" style="--r:1.5deg">
+      <i class="pin__tack pin__tack--lime" aria-hidden="true"></i>
+      <div class="pin__shot">
+        <div class="cover cover--bio" aria-hidden="true"><b>ITS / 16S</b><span>metabarcoding</span></div>
+        <div class="preview preview--chart" aria-hidden="true">
+          <svg viewBox="0 0 220 120" fill="none" stroke="#1d2a6e" stroke-width="2"><path d="M20 60 H50 V25 H90 V12 H140 M90 25 V38 H140 M50 60 V95 H100 V80 H140 M100 95 V108 H140"/>
+            <g fill="#326bff" stroke="none"><circle cx="146" cy="12" r="4"/><circle cx="146" cy="38" r="4"/><circle cx="146" cy="80" r="4"/><circle cx="146" cy="108" r="4"/></g>
+            <g fill="#1d2a6e" stroke="none" font-size="9"><text x="156" y="15">clade A</text><text x="156" y="41">clade B</text><text x="156" y="83">clade C</text><text x="156" y="111">outgroup</text></g></svg>
+        </div>
+      </div>
+      <div class="pin__body">
+        <h3>Phylogénie de microalgues</h3>
+        <p>Stage M1 à l'ENS Paris : traitement de données de metabarcoding et analyses phylogénétiques de séquences ITS et 16S.</p>
+        <p class="tags"><span>Bio-informatique</span><span>Data</span></p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ PARCOURS : GIT LOG ============ -->
+<section class="gitlog-section" id="parcours" aria-labelledby="parcours-title">
+  <div class="section-head section-head--light">
+    <p class="kicker">05 · l'étagère · parcours</p>
+    <h2 id="parcours-title"><code>git log --graph</code> de ma vie.</h2>
+  </div>
+
+  <div class="gitlog">
+    <div class="gitlog__bar"><i></i><i></i><i></i><span>~/pierre (alternance)</span></div>
+    <ol class="commits">
+      <li class="commit commit--head reveal">
+        <span class="hash">f3a91c0</span> <span class="ref">HEAD → alternance</span> <span class="ref ref--remote">origin/bleuebuzz ?</span>
+        <h3>feat: rejoindre une équipe web &amp; IA en alternance</h3>
+        <p class="date">Maintenant · Marseille</p>
+        <p>Alternance de 33 mois au rythme Epitech. Disponible dès maintenant, véhiculé (permis B et A).</p>
+      </li>
+      <li class="commit reveal">
+        <span class="hash">b7e2d44</span> <span class="ref ref--branch">dev</span>
+        <h3>feat(epitech): Pré-MSc puis MSc, Epitech Marseille</h3>
+        <p class="date">2026 → 2029 · Bac+5</p>
+        <p>Formation intensive par projets : développement, systèmes, algorithmique, gestion de données et IA. Projets en équipe : CozyDesk (React, Flask, PostgreSQL), Oni Shin Tan (Java), Portfolio.</p>
+      </li>
+      <li class="commit commit--merge reveal">
+        <span class="hash">9c04aa1</span>
+        <h3>Merge branch 'biologie' into 'dev'</h3>
+        <p class="date">2026</p>
+        <p>La rigueur du labo, le goût de la donnée et la relation client passent dans le code.</p>
+      </li>
+      <li class="commit commit--bio reveal">
+        <span class="hash">5d1b8e7</span> <span class="ref ref--bio">biologie</span>
+        <h3>feat(alphenyx): technicien de laboratoire</h3>
+        <p class="date">2024 → 2026 · Marseille</p>
+        <p>Collecte, production et expédition d'échantillons biologiques depuis Marseille vers le monde entier. Gestion de stock, relation client, délais serrés.</p>
+      </li>
+      <li class="commit commit--bio reveal">
+        <span class="hash">2a6f310</span>
+        <h3>feat(imbe): stage de fin d'études, analyses sous R</h3>
+        <p class="date">2023 · IMBE, Marseille</p>
+        <p>Projet Arbiozome, encadré par Steven Criquet. Effet d'intrants biofertilisants sur un sol de verger : caractérisation, quantification, statistiques sous R.</p>
+      </li>
+      <li class="commit commit--bio reveal">
+        <span class="hash">e81c2d9</span>
+        <h3>feat(ens): stage de Master 1, metabarcoding</h3>
+        <p class="date">2022 · École Normale Supérieure, Paris</p>
+        <p>Encadré par Richard Dorrell, département de biologie. Données de metabarcoding de microalgues, analyses phylogénétiques ITS et 16S.</p>
+      </li>
+      <li class="commit commit--bio commit--root reveal">
+        <span class="hash">0000001</span>
+        <h3>init: Master Biotechnologie, Biologie et Environnement</h3>
+        <p class="date">2021 → 2023 · Aix-Marseille Université</p>
+        <p>Biologie végétale, biotechnologies, bio- et phytoremédiation, normes et risques agroalimentaires.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ HOBBIES & SOFT SKILLS ============ -->
+<section class="hobbies" id="hobbies" aria-labelledby="hobbies-title">
+  <div class="section-head">
+    <p class="kicker">06 · la plante · hors écran</p>
+    <h2 id="hobbies-title">Ce qui pousse quand l'écran est éteint.</h2>
+  </div>
+
+  <div class="hobbies__grid">
+    <div class="stickers reveal" aria-label="Qualités">
+      <span class="sticker" style="--r:-6deg;--c:#b2f74d">calme</span>
+      <span class="sticker" style="--r:4deg;--c:#326bff;--t:#fff">autonome</span>
+      <span class="sticker" style="--r:-2deg;--c:#fff8c4">réfléchi</span>
+      <span class="sticker" style="--r:7deg;--c:#1d2a6e;--t:#fff">esprit d'équipe</span>
+      <span class="sticker" style="--r:-5deg;--c:#ffd0d8">adaptable</span>
+      <span class="sticker" style="--r:3deg;--c:#fff">curieux</span>
     </div>
 
-    <section class="contactme-section" id="contact">
-  <h2>Contactez Moi</h2>
+    <ul class="hobby-list reveal">
+      <li><span aria-hidden="true">🏃</span><div><b>Trail &amp; running</b><a href="https://www.strava.com/athletes/145033553" target="_blank" rel="noopener">mon Strava ↗</a></div></li>
+      <li><span aria-hidden="true">📚</span><div><b>Lecture</b><a href="https://www.gleeph.com/profile/AC6ACF04C1B241F2B1912137DB333014" target="_blank" rel="noopener">ma bibliothèque Gleeph ↗</a></div></li>
+      <li><span aria-hidden="true">🍅</span><div><b>Potager</b><small>patience et itérations, comme en dev</small></div></li>
+      <li><span aria-hidden="true">🥾</span><div><b>Randonnée</b><small>le meilleur debug, c'est le grand air</small></div></li>
+      <li><span aria-hidden="true">🔨</span><div><b>Rénovation</b><small>je finis ce que je commence</small></div></li>
+    </ul>
 
-  <form class="contact-form" action="https://formspree.io/f/xrpbokow" method="post">
-    <label for="name">Name</label>
-    <input
-      type="text"
-      id="name"
-      name="name"
-      placeholder="Nom Prénom"
-      required
-    />
-
-    <label for="email">Email</label>
-    <input
-      type="email"
-      id="email"
-      name="email"
-      placeholder="Antoine@dupont.com"
-      required
-    />
-
-    <label for="message">Message</label>
-    <textarea
-      id="message"
-      name="message"
-      rows="6"
-      placeholder="Ecrire votre message..."
-      required
-    ></textarea>
-
-    <button type="submit">Envoyer</button>
-  </form>
+    <ul class="facts reveal">
+      <li><b>Anglais</b> C1, équivalent TOEIC (examen interne Epitech)</li>
+      <li><b>Permis</b> B + A, véhiculé</li>
+      <li><b>Base</b> Marseille</li>
+    </ul>
+  </div>
 </section>
-<a href="#contact" class="mobile-contact-bar">
-  Me contacter
-</a>
 
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact" aria-labelledby="contact-title">
+  <div class="section-head section-head--light">
+    <p class="kicker">07 · le téléphone · contact</p>
+    <h2 id="contact-title">On code dans la même équipe&nbsp;?</h2>
+  </div>
 
-    <footer>
-      <p>Pierre DER GAZERIAN — CV Digital</p>
-      <a href="mailto:pierre.der-gazerian@epitech.eu">Me contacter</a>
-    </footer>
+  <div class="contact__grid">
+    <ul class="contact__links">
+      <li><a href="mailto:pierre.der-gazerian@epitech.eu"><span>email</span>pierre.der-gazerian@epitech.eu</a></li>
+      <li><a href="https://www.linkedin.com/in/pierre-der-gazerian-566a941b8/" target="_blank" rel="noopener"><span>linkedin</span>pierre-der-gazerian</a></li>
+      <li><a href="https://github.com/PierreDer13" target="_blank" rel="noopener"><span>github</span>PierreDer13</a></li>
+      <li><a href="https://pierreder13.github.io/PortFolio/" target="_blank" rel="noopener"><span>portfolio</span>pierreder13.github.io</a></li>
+      <li><a href="cv-pierre-der-gazerian.pdf" download><span>pdf</span>CV imprimable ⤓</a></li>
+    </ul>
 
-  </main>
+    <form class="tform" action="https://formspree.io/f/xrpbokow" method="post">
+      <div class="tform__bar"><i></i><i></i><i></i><span>nouveau-message.sh</span></div>
+      <label><span class="p">$ nom</span><input type="text" name="name" placeholder="Prénom Nom" autocomplete="name" required></label>
+      <label><span class="p">$ email</span><input type="email" name="email" placeholder="vous@bleuebuzz.fr" autocomplete="email" required></label>
+      <label class="tform__msg"><span class="p">$ message</span><textarea name="message" rows="5" placeholder="Bonjour Pierre, on aimerait vous rencontrer…" required></textarea></label>
+      <input type="hidden" name="_subject" value="Contact depuis le CV (bleuebuzz)">
+      <button type="submit" class="btn btn--lime">Envoyer <kbd>↵</kbd></button>
+    </form>
+  </div>
+</section>
 
+</main>
+
+<footer class="footer">
+  <p>Pierre Der Gazerian · CV codé à la main en HTML, CSS et JavaScript.</p>
+  <p>Lisible par les humains et par les IA : <a href="llms.txt">llms.txt</a> · JSON-LD dans le <code>&lt;head&gt;</code>.</p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<a href="#contact" class="fab">Me contacter</a>
+
+<script src="script.js" defer></script>
 </body>
 </html>
