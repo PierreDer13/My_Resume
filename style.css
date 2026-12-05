@@ -342,7 +342,8 @@ section { padding: clamp(72px, 10vw, 120px) clamp(18px, 5vw, 64px); }
 .desk-kbd .kbd-base { fill: #2b3687; }
 
 .desk__labels { position: absolute; inset: 0; pointer-events: none; }
-.desk__labels span {
+.desk__labels > * {
+  pointer-events: auto; cursor: pointer; border: 0; text-decoration: none;
   position: absolute; transform: translate(-50%, -50%);
   padding: 3px 10px; border-radius: 999px;
   font: 600 .74rem var(--f-mono); white-space: nowrap;
@@ -351,7 +352,7 @@ section { padding: clamp(72px, 10vw, 120px) clamp(18px, 5vw, 64px); }
   opacity: .92;
   transition: transform .3s, background .3s, color .3s;
 }
-.desk__labels span.is-hot { background: var(--lime); color: var(--ink); transform: translate(-50%, -50%) scale(1.12); }
+.desk__labels > *:hover, .desk__labels > .is-hot { background: var(--lime); color: var(--ink); transform: translate(-50%, -50%) scale(1.12); }
 .desk__labels .lbl-lamp { background: #fff3b0; color: var(--ink); }
 
 .desk__list { display: none; }

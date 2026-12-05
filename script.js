@@ -267,7 +267,9 @@
   }
 
   /* ---------- Étiquettes des objets ---------- */
-  const labels = $$(".desk__labels span");
+  const labels = $$(".desk__labels > *");
+  const lampLabel = $(".desk__labels .lbl-lamp");
+  if (lampLabel && lamp) lampLabel.addEventListener("click", toggleLamp);
   $$(".desk .hotspot").forEach((hs) => {
     const name = hs.dataset.label;
     const lbl = labels.find((l) => l.textContent.trim().toLowerCase() === name);
