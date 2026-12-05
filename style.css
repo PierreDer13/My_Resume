@@ -659,3 +659,26 @@ section { padding: clamp(72px, 10vw, 120px) clamp(18px, 5vw, 64px); }
   *, *::before, *::after { animation-duration: .001s !important; animation-iteration-count: 1 !important; transition-duration: .001s !important; scroll-behavior: auto !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* ==========================================================
+   MODE NUIT (lampe du bureau ou touche L)
+   ========================================================== */
+body, .desk-section, .why, .hobbies, .why__card, .hobby-list li, .board-section { transition: background-color .5s, color .5s, border-color .5s; }
+html.night { color-scheme: dark; }
+html.night body { background: #0e1233; color: #d6dbff; }
+html.night .desk-section, html.night .hobbies { background: #0e1233; }
+html.night .why { background: #11163d; }
+html.night .section-head h2 { color: #fff; }
+html.night .section-head h2 span { color: #8fb0ff; }
+html.night .kicker { color: var(--lime); }
+html.night .lead { color: #b9bfe6; }
+html.night .why__card { background: #1a2156; border-color: rgba(255,255,255,.08); }
+html.night .why__card h3 { color: #fff; }
+html.night .why__card p { color: #b9bfe6; }
+html.night .why__num { color: #8fb0ff; }
+html.night .board-section { background-color: #6b4c2c; }
+html.night .hobby-list li { background: #1a2156; border-color: rgba(255,255,255,.08); }
+html.night .hobby-list b { color: #fff; }
+html.night .hobby-list a { color: #9fb6ff; }
+html.night .hobby-list small { color: #b9bfe6; }
+html.night .desk__list a { background: #1a2156; border-color: rgba(255,255,255,.08); color: #fff; }

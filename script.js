@@ -127,6 +127,8 @@
     if (e.key.length === 1) {
       buffer = (buffer + e.key.toLowerCase()).slice(-10);
       if (buffer === "alternance") unlock();
+      // Touche L : allume / éteint la lampe (sauf au milieu de « alternance »)
+      else if (e.key.toLowerCase() === "l" && !e.repeat && !buffer.endsWith("al")) toggleLamp();
     }
   });
   function unlock() {
@@ -253,12 +255,17 @@
 
   /* ---------- Lampe : jour / nuit ---------- */
   const desk = $("#desk"), lamp = $("#lamp");
-  const hour = new Date().getHours();
-  if (desk && (hour >= 20 || hour < 7)) { desk.classList.add("night"); lamp.setAttribute("aria-pressed", "true"); }
-  const toggleLamp = () => {
-    const on = desk.classList.toggle("night");
-    lamp.setAttribute("aria-pressed", String(on));
+  const themeMeta = $('meta[name="theme-color"]');
+  // Un seul état « nuit » pour le bureau et toute la page
+  const setNight = (on) => {
+    document.documentElement.classList.toggle("night", on);
+    desk && desk.classList.toggle("night", on);
+    lamp && lamp.setAttribute("aria-pressed", String(on));
+    themeMeta && themeMeta.setAttribute("content", on ? "#0e1233" : "#141a4a");
   };
+  const toggleLamp = () => setNight(!document.documentElement.classList.contains("night"));
+  const hour = new Date().getHours();
+  if (hour >= 20 || hour < 7) setNight(true);
   if (lamp) {
     lamp.addEventListener("click", toggleLamp);
     lamp.addEventListener("keydown", (e) => {
